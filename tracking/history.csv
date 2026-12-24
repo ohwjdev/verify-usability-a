@@ -9,3 +9,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T16:07:22.377Z,P0004,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0004""}",8
 2026-12-23T16:07:57.023Z,P0004,,297915765,submit_encoding,accepted,,campaign.submitScoreDefinition,1,"{""task_id"":""P0004"",""movements"":1,""changes"":0}",9
 2026-12-24T16:13:36.813Z,T0001,,297915765,claim_encoding,accepted,,campaign.openEditor,1,"{""task_id"":""T0001""}",10
+2026-12-24T16:17:39.411Z,T0001,,297915765,reap,released,encoding,,,,
