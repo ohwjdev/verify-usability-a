@@ -40,5 +40,5 @@ validation:
   required_validations: 0
   pass_threshold: 0
 locking:
-  stale_after_minutes: 1440
+  stale_after_minutes: 3
   max_claims_per_person: 10
